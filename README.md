@@ -14,12 +14,9 @@ True security is not the absence of threats, but the mastery of resilience again
 ## 💻 Tech Arsenal
 I thrive on building secure, optimized systems and experimenting with modern tech stacks:
 
-- **Languages:** C | C++ | Python | Java | TypeScript (Learning) | Rust (Learning)
+- **Languages:** C | C++ | RUST | Python | Java | TypeScript
 - **Domains:** Cybersecurity | Digital Forensics | System Hygiene | Purple Teaming  
 - **Cybersecurity Tools:**  
-Nmap | Metasploit Framework | Wireshark | John the Ripper | Hashcat | Autopsy | SQLmap | Hydra | Aircrack-ng  
-Burp Suite | Trivy | Nikto | Medusa | OWASP ZAP | Wfuzz | Tcpdump | Ettercap | Maltego | Recon-ng | Netcat | TOR | Browser Mirrored  
-
 ---
 
 ## 🛠️ What I Do
